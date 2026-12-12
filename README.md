@@ -9,7 +9,7 @@ A Python-based chemical reactor performance analyzer that models first-order rea
 
 ## Architecture & Results
 
-![System Architecture](system_architecture.png)
+![Program Flowchart](P4_Flowchart_floyd81.png)
 ![Conversion vs Time](conversion_vs_time.png)
 ![Rate Constant vs Temperature](rate_constant_vs_temperature.png)
 ![Target Time vs Temperature](target_time_vs_temperature.png)
